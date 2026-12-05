@@ -1,2 +1,3 @@
-# chaveiro-one-e0cad2
-Chaveiro(a) em Jardim das Palmeiras, Várzea Paulista - site oficial
+# Chaveiro ONE
+
+Site gerado com dados publicos do Google Maps. Layout: Chaveiro.
